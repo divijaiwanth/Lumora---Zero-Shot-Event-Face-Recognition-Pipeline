@@ -1,0 +1,10 @@
+torch
+torchvision
+opencv-python
+numpy
+faiss-cpu
+streamlit
+Pillow
+scikit-learn
+insightface
+tqdm
